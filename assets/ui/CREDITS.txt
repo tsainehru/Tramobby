@@ -1,0 +1,4 @@
+Kenney Pixel Platformer heart icons (CC0): https://kenney.nl/assets/pixel-platformer
+Kenney Pixel UI Pack panels/buttons (CC0): https://kenney.nl/assets/pixel-ui-pack
+Monogram pixel font by datagoblin (CC0): https://datagoblin.itch.io/monogram
+Hearts extracted from the original 18x18 tiles without repainting.

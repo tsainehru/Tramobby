@@ -1,0 +1,7 @@
+# Godot-generated project data and web exports
+/.godot/
+/build/
+
+# OS metadata
+.DS_Store
+Thumbs.db
